@@ -1,0 +1,11 @@
+# Ignore all customer support case folders, archives, logs, and runtime state by default
+/*
+
+# Track only the extractor CLI, tests, and documentation
+!/.gitignore
+!/README.md
+!/case_extract.py
+!/tests/
+/tests/__pycache__/
+*.pyc
+.DS_Store
